@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /founders/
+
+Sitemap: https://www.nextlevelamarante.com/sitemap.xml

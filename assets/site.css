@@ -304,3 +304,23 @@ body.has-sticky .site-footer{padding-bottom:110px}
 .consent .btn{min-height:40px;padding:6px 14px;font-size:15px;flex:1}
 
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ═══ Horário por dia (telemóvel) ═══ */
+.day-tabs{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:10px}
+.day-tabs[hidden]{display:none}
+.day-tabs button{min-height:44px;border:1px solid var(--line);background:var(--dark);color:var(--muted);font-family:var(--display);font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.day-tabs button[aria-selected="true"]{background:var(--y);border-color:var(--y);color:var(--ink)}
+.day-list{border:1px solid var(--line);background:var(--dark)}
+.day-list .dl-row{display:flex;gap:16px;padding:14px 16px;border-bottom:1px solid var(--line);font-size:16px;color:var(--white)}
+.day-list .dl-row:last-child{border-bottom:0}
+.day-list .dl-row b{font-family:var(--display);font-weight:700;min-width:58px;color:var(--y)}
+.day-list p{padding:14px 16px}
+@media (max-width:759px){#horarios .table-wrap{display:none}}
+@media (min-width:760px){.day-tabs,.day-list{display:none !important}}
+
+/* ═══ Horário HYROX ═══ */
+.hx-sched{margin-top:18px;border:1px solid var(--line);background:var(--dark)}
+.hx-day{display:flex;gap:14px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:15px;color:var(--muted)}
+.hx-day:last-child{border-bottom:0}
+.hx-day b{font-family:var(--display);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--y);min-width:40px}
+.hx-day em{font-style:normal;color:var(--white)}
