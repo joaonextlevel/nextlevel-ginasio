@@ -324,3 +324,14 @@ body.has-sticky .site-footer{padding-bottom:110px}
 .hx-day:last-child{border-bottom:0}
 .hx-day b{font-family:var(--display);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--y);min-width:40px}
 .hx-day em{font-style:normal;color:var(--white)}
+
+/* ═══ Campanha com prazo ═══ */
+.promo{background:var(--y);color:var(--ink);padding:26px;margin:0 0 18px;max-width:880px;display:grid;gap:10px;justify-items:start}
+.promo[hidden]{display:none}
+.promo .eyebrow{color:var(--ink-soft);margin:0}
+.promo h3{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(28px,5vw,40px);line-height:1;margin:0}
+.promo p{color:var(--ink);font-size:16px;margin:0}
+.promo .fine{color:var(--ink-soft);font-size:13px}
+.hero-promo{margin-top:10px;font-size:15px;color:var(--white);border-left:3px solid var(--y);padding-left:10px}
+.hero-promo[hidden]{display:none}
+.hero-promo a{color:var(--y);font-weight:600}
